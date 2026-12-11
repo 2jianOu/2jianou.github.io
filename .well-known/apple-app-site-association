@@ -6,6 +6,7 @@
         "appID": "7GHV78SZB9.com.leadtone.mig.139pe.iPhonet",
         "paths": [
           "*",
+          "/wx/*",
           "/qq_conn/1105571610/*"
         ]
       }
